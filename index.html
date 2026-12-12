@@ -1,193 +1,267 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prakash Acharya | Rails engineer</title>
-<meta name="description" content="Senior Rails engineer. Building ReelReview and teaching developers to direct Claude Code and own every line it writes.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --porcelain: #FAFAF7;
-    --ink: #191817;
-    --graphite: #6E6A63;
-    --ruby: #C21F30;
-    --hairline: #E4E1DB;
-    --diff-green-bg: #EAF5EE;
-    --diff-green: #1A7F37;
-    --diff-red-bg: #FBEDEC;
-    --diff-red: #B42318;
-    --serif: "IBM Plex Serif", Georgia, serif;
-    --sans: "IBM Plex Sans", -apple-system, sans-serif;
-    --mono: "IBM Plex Mono", ui-monospace, monospace;
-  }
-
-  * { box-sizing: border-box; margin: 0; }
-
-  body {
-    background: var(--porcelain);
-    color: var(--ink);
-    font-family: var(--sans);
-    font-size: 1.0625rem;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  main {
-    max-width: 40rem;
-    margin: 0 auto;
-    padding: 6rem 1.5rem 4rem;
-  }
-
-  a { color: var(--ruby); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-  a:hover { text-decoration-thickness: 2px; }
-  :focus-visible { outline: 2px solid var(--ruby); outline-offset: 3px; border-radius: 2px; }
-
-  .eyebrow {
-    font-family: var(--mono);
-    font-size: 0.8125rem;
-    color: var(--graphite);
-    margin-bottom: 3rem;
-  }
-
-  /* ---- the diff ---- */
-  .diff {
-    font-family: var(--mono);
-    font-size: 0.9375rem;
-    line-height: 1.7;
-    border: 1px solid var(--hairline);
-    border-radius: 6px;
-    overflow: hidden;
-    margin-bottom: 3.5rem;
-    background: #fff;
-  }
-  .diff-header {
-    font-size: 0.75rem;
-    color: var(--graphite);
-    padding: 0.5rem 1rem;
-    border-bottom: 1px solid var(--hairline);
-  }
-  .diff .line { display: block; padding: 0.1rem 1rem; white-space: pre-wrap; }
-  .diff .del { background: var(--diff-red-bg); color: var(--diff-red); }
-  .diff .add { background: var(--diff-green-bg); color: var(--diff-green); }
-
-  @media (prefers-reduced-motion: no-preference) {
-    .diff .add { animation: settle 0.9s ease-out 0.4s backwards; }
-    @keyframes settle {
-      from { opacity: 0; transform: translateY(4px); }
-      to   { opacity: 1; transform: none; }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prakash Acharya | Senior Ruby on Rails Engineer</title>
+  <meta name="description" content="Prakash Acharya is a senior Ruby on Rails engineer in Atlanta. Explore his work in healthcare, social media publishing, school ticketing, and video review.">
+  <link rel="canonical" href="https://prakashacharya.dev/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23bc1d33' d='M1 12 8 4h16l7 8-15 17z'/%3E%3Cpath fill='none' stroke='white' d='M1 12h30M8 4l8 25 8-25M10 12l6-8 6 8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Serif:wght@600&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #faf9f5;
+      --ink: #201f1d;
+      --body: #454440;
+      --quiet: #64615b;
+      --ruby: #b21930;
+      --line: #dbd9d1;
+      --serif: "IBM Plex Serif", Georgia, "Times New Roman", serif;
+      --sans: "IBM Plex Sans", -apple-system, Arial, sans-serif;
+      --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
     }
-  }
 
-  /* ---- identity ---- */
-  h1 {
-    font-family: var(--serif);
-    font-weight: 700;
-    font-size: 2.375rem;
-    line-height: 1.15;
-    letter-spacing: -0.01em;
-    margin-bottom: 0.75rem;
-  }
-  .role { color: var(--graphite); margin-bottom: 2.75rem; }
+    * { box-sizing: border-box; }
+    body, h1, h2, h3, p { margin: 0; }
+    body { background: var(--paper); color: var(--ink); font: 1.0625rem/1.58 var(--sans); }
+    .wrap { width: min(64rem, 88%); margin: 0 auto; }
+    a { color: inherit; text-decoration: none; }
+    a:hover { color: var(--ruby); text-decoration: underline; text-underline-offset: .24em; }
+    :focus-visible { outline: 2px solid var(--ruby); outline-offset: 5px; }
+    svg { display: block; }
+    .icon { width: 1.12em; height: 1.12em; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+    .inline { display: inline-flex; align-items: center; gap: .45rem; }
+    .accent { color: var(--ruby); }
 
-  /* ---- now (git-status board) ---- */
-  .now { list-style: none; padding: 0; margin-bottom: 3.5rem; }
-  .now li {
-    display: grid;
-    grid-template-columns: 7.5rem 1fr;
-    gap: 1rem;
-    padding: 0.75rem 0;
-    border-top: 1px solid var(--hairline);
-  }
-  .now li:last-child { border-bottom: 1px solid var(--hairline); }
-  .now .k {
-    font-family: var(--mono);
-    font-size: 0.8125rem;
-    color: var(--graphite);
-    padding-top: 0.2rem;
-  }
+    header, footer, nav, .links, .line { display: flex; align-items: center; }
+    header, footer, .line { justify-content: space-between; gap: 1rem; }
+    header { padding: 1.6rem 0; border-bottom: 1px solid var(--line); }
+    .brand { font: 500 .9375rem var(--mono); letter-spacing: -.035em; }
+    .brand span { margin-right: .2rem; font-weight: 500; }
+    nav, .links { gap: 1.65rem; font-size: .9375rem; font-weight: 500; }
 
-  /* ---- course ---- */
-  .course {
-    border: 1px solid var(--ink);
-    border-radius: 6px;
-    padding: 1.75rem;
-    margin-bottom: 3.5rem;
-  }
-  .course .k {
-    font-family: var(--mono);
-    font-size: 0.75rem;
-    color: var(--ruby);
-    display: block;
-    margin-bottom: 0.5rem;
-  }
-  .course h2 {
-    font-family: var(--serif);
-    font-weight: 600;
-    font-size: 1.5rem;
-    line-height: 1.25;
-    margin-bottom: 0.75rem;
-  }
-  .course p { color: var(--graphite); margin-bottom: 1.5rem; }
-  .course .cta {
-    display: inline-block;
-    font-family: var(--mono);
-    font-size: 0.9375rem;
-    background: var(--ink);
-    color: var(--porcelain);
-    text-decoration: none;
-    padding: 0.65rem 1.25rem;
-    border-radius: 4px;
-  }
-  .course .cta:hover { background: var(--ruby); }
+    .intro { display: grid; grid-template-columns: 1fr 33%; align-items: center; padding: clamp(3rem, 5.4vw, 5rem) 0; }
+    .location, .date, footer { font: .8125rem/1.5 var(--mono); color: var(--quiet); }
+    .location { letter-spacing: .05em; }
+    .location .icon { color: var(--ruby); width: 1.25em; height: 1.25em; }
+    h1 { font: 600 clamp(2.5rem, 5.8vw, 4.375rem)/1.12 var(--serif); letter-spacing: -.055em; margin: .6rem 0 .55rem; }
+    .title { font-size: clamp(1.25rem, 2.3vw, 1.55rem); font-weight: 500; letter-spacing: -.025em; line-height: 1.28; }
+    .bio { font-size: 1.15rem; color: var(--body); margin: 1.25rem 0 1.7rem; max-width: 32em; padding-right: 1.5rem; text-wrap: pretty; }
+    .gem { color: var(--ruby); width: 100%; }
+    .links { flex-wrap: wrap; }
+    .links .icon { width: 1.25em; height: 1.25em; }
+    .email { color: var(--ruby); }
 
-  .contact { margin-bottom: 4rem; }
+    section { display: grid; grid-template-columns: 25% 1fr; border-top: 1px solid var(--ink); padding: 2.45rem 0 2.75rem; }
+    h2 { font: 600 1.625rem/1.2 var(--serif); letter-spacing: -.035em; }
+    h3 { font-size: 1.3rem; font-weight: 600; letter-spacing: -.025em; line-height: 1.4; }
+    .date { flex-shrink: 0; }
+    .role { margin-top: .16rem; color: var(--ruby); font-size: 1rem; font-weight: 500; }
+    .detail { margin-top: .7rem; color: var(--body); text-wrap: pretty; }
+    .degree { color: var(--body); margin-top: .15rem; }
+    article + article { border-top: 1px solid var(--line); margin-top: 1.7rem; padding-top: 1.7rem; }
+    footer { border-top: 1px solid var(--ink); padding: 1.6rem 0 2.6rem; }
 
-  footer {
-    font-size: 0.8125rem;
-    color: var(--graphite);
-    border-top: 1px solid var(--hairline);
-    padding-top: 1.25rem;
-  }
-
-  @media (max-width: 30rem) {
-    main { padding-top: 3.5rem; }
-    h1 { font-size: 1.875rem; }
-    .now li { grid-template-columns: 1fr; gap: 0.15rem; }
-  }
-</style>
+    @media (max-width: 56rem) {
+      .wrap { width: 90%; }
+      section { grid-template-columns: 1fr; padding: 2rem 0; }
+      h2 { margin-bottom: 1.7rem; }
+      .bio { font-size: 1.0625rem; }
+      nav, .links { gap: 1.15rem; }
+    }
+    @media (max-width: 43rem) {
+      .wrap { width: auto; margin: 0 clamp(1rem, 5.5vw, 1.35rem); }
+      header { flex-wrap: wrap; padding: 1.1rem 0; gap: .8rem; }
+      .brand { font-size: .875rem; }
+      nav { font-size: .875rem; gap: 1.2rem; flex-wrap: wrap; }
+      .intro { padding: 2.5rem 0 2.1rem; grid-template-columns: 1fr auto; }
+      .profile { display: contents; }
+      .location { grid-column: 1; grid-row: 1; }
+      .gem { grid-column: 2; grid-row: 1; width: 5.75rem; margin: -1.3rem -.5rem -.7rem 0; }
+      .profile > :not(.location) { grid-column: 1 / -1; }
+      h1 { font-size: clamp(1.875rem, 9.75vw, 3.4rem); margin: .6rem 0; }
+      .title { font-size: clamp(1rem, 4.95vw, 1.25rem); }
+      .bio { padding: 0; margin: 1rem 0 1.3rem; }
+      .links { gap: clamp(.75rem, 4.5vw, 1.25rem); font-size: .9rem; }
+      .line, footer { flex-direction: column; align-items: flex-start; gap: .4rem; }
+      .date { order: -1; font-size: .78rem; }
+      h2 { font-size: 1.55rem; margin-bottom: 1.5rem; }
+      h3 { font-size: 1.23rem; }
+      .detail, .degree { font-size: 1rem; }
+      footer { font-size: .75rem; gap: .85rem; }
+    }
+  </style>
 </head>
-<body>
-<main>
-  <p class="eyebrow">~/prakashacharya.dev</p>
+<body id="top">
+<div class="wrap">
+  <header>
+    <a class="brand" href="#top"><span class="accent" aria-hidden="true">~/</span>prakashacharya.dev</a>
+    <nav aria-label="Main">
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+    </nav>
+  </header>
 
-  <div class="diff" role="img" aria-label="A code diff: the line 'AI writes your app. You ship it unread.' is removed and replaced with 'AI drafts. You read every line. You own what ships.'">
-    <div class="diff-header">how_to_build_with_ai.md</div>
-    <span class="line del">- AI writes your app. You ship it unread.</span>
-    <span class="line add">+ AI drafts. You read every line. You own what ships.</span>
-  </div>
+  <main>
+    <div class="intro">
+      <div class="profile">
+        <p class="location inline">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          Atlanta, Georgia
+        </p>
+        <h1>Prakash Acharya<span class="accent" aria-hidden="true">.</span></h1>
+        <p class="title">Senior Ruby on Rails Engineer</p>
+        <p class="bio">I’ve been building web apps since 2017. Today I work on healthcare software at Patient Discovery Solutions. In my spare time, I’m usually playing bass, practicing guitar, or working on <a href="#projects" class="accent">Reel Review</a>.</p>
+        <div class="links">
+          <a class="inline email" href="mailto:prakash@prakashacharya.dev">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+            Email
+          </a>
+          <a class="inline" href="https://github.com/pacharya92">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21.5v-3.7c0-.9.3-1.5.8-2-3.7-.4-6.3-2-6.3-6 0-1.5.5-2.7 1.4-3.7-.3-1.2-.3-2.5.1-3.6 1.2-.1 2.8.6 4.2 1.5a13 13 0 0 1 5.6 0c1.4-.9 3-1.6 4.2-1.5.4 1.1.4 2.4.1 3.6.9 1 1.4 2.2 1.4 3.7 0 4-2.6 5.6-6.3 6 .5.5.8 1.1.8 2v3.7M9 19c-5 1.5-4.1-2.5-6.8-3"/></svg>
+            GitHub
+          </a>
+          <a class="inline" href="https://www.linkedin.com/in/prakash-a-633589255/">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="3"/><path d="M7.3 10.8v6.5M7.3 7.1v.2M11.5 10.8v6.5m0-3.9a2.7 2.7 0 0 1 5.4 0v3.9" stroke-width="2.2"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+      <!-- A faceted ruby in orthographic projection. -->
+      <svg class="gem" viewBox="0 0 340 314" fill="none" aria-hidden="true">
+        <defs>
+          <pattern id="thin" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+            <rect width="4" height="4" fill="#fff6ee"/><path d="M0 0V4" stroke="#da3746" stroke-width="1.2"/>
+          </pattern>
+          <pattern id="hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+            <rect width="3" height="3" fill="#ffc4b9"/><path d="M0 0V3" stroke="#bf1c31" stroke-width="2.8"/>
+          </pattern>
+          <pattern id="rose" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-55)">
+            <rect width="3" height="3" fill="#fff7ed"/><path d="M0 0V3" stroke="#cd2638" stroke-width="2.3"/>
+          </pattern>
+        </defs>
+        <g stroke="currentColor" stroke-width=".75" opacity=".44">
+          <circle cx="170" cy="151" r="129" stroke-dasharray="2 4"/>
+          <path d="M19 151H321 M170 6V296 M21 199L319 103 M124 9L216 293" stroke-dasharray="4 4"/>
+          <path d="M36 22h10m-5 -5v10 M294 22h10m-5 -5v10 M36 280h10m-5 -5v10 M294 280h10m-5 -5v10"/>
+          <ellipse cx="170" cy="151" rx="151" ry="40" transform="rotate(-18 170 151)"/>
+        </g>
+        <g stroke="#ab172c" stroke-width="1.15" stroke-linejoin="round">
+          <polygon fill="#bc1d33" points="279.6,139.5 253.7,159.8 249.3,196.8"/>
+          <polygon fill="#ed4b54" points="253.7,159.8 215.3,179.4 212.8,219.4"/>
+          <polygon fill="url(#rose)" points="215.3,179.4 170.2,195.4 212.8,219.4"/>
+          <polygon fill="url(#hatch)" points="253.7,159.8 212.8,219.4 207.1,265.2 249.3,196.8"/>
+          <polygon fill="url(#thin)" points="170.2,195.4 125.4,205.3 161.6,234.2"/>
+          <polygon fill="#ffb3a9" points="125.4,205.3 87.5,207.6 161.6,234.2"/>
+          <polygon fill="#bc1d33" points="170.2,195.4 161.6,234.2 207.1,265.2 212.8,219.4"/>
+          <polygon fill="url(#rose)" points="87.5,207.6 62.4,202 125.8,232.3"/>
+          <polygon fill="url(#hatch)" points="87.5,207.6 125.8,232.3 207.1,265.2 161.6,234.2"/>
+          <polygon fill="#fffaf4" points="287.5,117.2 278.1,135 279.6,139.5 289,121.7"/>
+          <polygon fill="#fffaf4" points="278.1,135 252.2,155.3 253.7,159.8 279.6,139.5"/>
+          <polygon fill="#fffaf4" points="252.2,155.3 213.8,174.9 215.3,179.4 253.7,159.8"/>
+          <polygon fill="#fffaf4" points="213.8,174.9 168.8,190.9 170.2,195.4 215.3,179.4"/>
+          <polygon fill="#fffaf4" points="168.8,190.9 123.9,200.8 125.4,205.3 170.2,195.4"/>
+          <polygon fill="#fffaf4" points="123.9,200.8 86,203.1 87.5,207.6 125.4,205.3"/>
+          <polygon fill="#fffaf4" points="86,203.1 61,197.5 62.4,202 87.5,207.6"/>
+          <polygon fill="#fffaf4" points="61,197.5 52.5,184.8 53.9,189.3 62.4,202"/>
+          <polygon fill="#ed4b54" points="246,111.5 278.1,135 287.5,117.2"/>
+          <polygon fill="url(#hatch)" points="246,111.5 252.2,155.3 278.1,135"/>
+          <polygon fill="#bc1d33" points="225.4,89.8 246,111.5 287.5,117.2 246.8,87.5"/>
+          <polygon fill="url(#thin)" points="225.4,89.8 204.8,112.1 246,111.5"/>
+          <polygon fill="#ffb3a9" points="195.6,142.8 213.8,174.9 252.2,155.3"/>
+          <polygon fill="#bc1d33" points="195.6,142.8 168.8,190.9 213.8,174.9"/>
+          <polygon fill="url(#rose)" points="204.8,112.1 195.6,142.8 252.2,155.3 246,111.5"/>
+          <polygon fill="#ffe5dd" points="204.8,112.1 155.8,133 195.6,142.8"/>
+          <polygon fill="#ffe5dd" points="125.1,163.1 123.9,200.8 168.8,190.9"/>
+          <polygon fill="url(#rose)" points="125.1,163.1 86,203.1 123.9,200.8"/>
+          <polygon fill="#ed4b54" points="155.8,133 125.1,163.1 168.8,190.9 195.6,142.8"/>
+          <polygon fill="url(#thin)" points="155.8,133 107.3,140.2 125.1,163.1"/>
+          <polygon fill="url(#thin)" points="75.7,160.5 61,197.5 86,203.1"/>
+          <polygon fill="#ed4b54" points="75.7,160.5 52.5,184.8 61,197.5"/>
+          <polygon fill="#fffaf4" points="107.3,140.2 75.7,160.5 86,203.1 125.1,163.1"/>
+          <polygon fill="#ffb3a9" points="107.3,140.2 87.7,129.5 75.7,160.5"/>
+          <polygon fill="url(#rose)" points="87.7,129.5 76.4,136.6 52.5,184.8 75.7,160.5"/>
+          <polygon fill="#ed4b54" points="87.7,129.5 108.4,107.1 76.4,136.6"/>
+          <polygon fill="url(#thin)" points="246.8,87.5 287.5,117.2 279,104.5"/>
+          <polygon fill="url(#rose)" points="205.8,79.1 225.4,89.8 246.8,87.5"/>
+          <polygon fill="#fffaf4" points="205.8,79.1 157.3,86.3 108.4,107.1 87.7,129.5 107.3,140.2 155.8,133 204.8,112.1 225.4,89.8"/>
+        </g>
+      </svg>
+    </div>
 
-  <h1>Prakash Acharya</h1>
-  <p class="role">Senior Rails engineer. Nine years of production software, currently in healthcare SaaS.</p>
+    <section id="experience" aria-labelledby="work-heading">
+      <h2 id="work-heading">Experience</h2>
+      <div>
+        <article>
+          <div class="line">
+            <h3>Patient Discovery Solutions</h3>
+            <p class="date"><time datetime="2022-10">Oct 2022</time> – Present</p>
+          </div>
+          <p class="role">Full Stack Software and Infrastructure Developer</p>
+          <p class="detail">I build tools that help care teams review patient assessments and track follow-up care. I work across Rails and Vue.js, integrate healthcare APIs, tune PostgreSQL queries, and manage AWS infrastructure with Terraform.</p>
+        </article>
+        <article>
+          <div class="line">
+            <h3>HeyOrca</h3>
+            <p class="date"><time datetime="2019-02">Feb 2019</time> – <time datetime="2020-03">Mar 2020</time></p>
+          </div>
+          <p class="role">Full Stack Software Developer</p>
+          <p class="detail">I worked on a shared calendar that let marketing teams schedule posts across social networks. I built features in React and Laravel and connected the app to publishing APIs and AWS Lambda.</p>
+        </article>
+        <article>
+          <div class="line">
+            <h3>GoFan</h3>
+            <p class="date"><time datetime="2017-03">Mar 2017</time> – <time datetime="2018-12">Dec 2018</time></p>
+          </div>
+          <p class="role">Ruby on Rails Developer</p>
+          <p class="detail">I built interactive seating maps so families could pick their seats for school games and performances. I used Active Record to model the rows and sections in each stadium or theater.</p>
+        </article>
+      </div>
+    </section>
 
-  <ul class="now">
-    <li><span class="k">shipping</span><span>ReelReview, a video review tool built with the exact AI-assisted workflow I teach.</span></li>
-    <li><span class="k">writing</span><span>A course on building and deploying a real Rails 8 SaaS with Claude Code, responsibly.</span></li>
-    <li><span class="k">stack</span><span>Ruby, Rails, Hotwire, SQLite/Postgres, Claude Code, a VPS.</span></li>
-  </ul>
+    <section id="education" aria-labelledby="school-heading">
+      <h2 id="school-heading">Education</h2>
+      <div>
+        <article>
+          <div class="line">
+            <h3>Georgia Tech</h3>
+            <p class="date">Starting Spring 2027</p>
+          </div>
+          <p class="degree">Incoming M.S. student in Computer Science (OMSCS)</p>
+        </article>
+        <article>
+          <div class="line">
+            <h3>Clayton State University</h3>
+            <p class="date"><time datetime="2016">2016</time></p>
+          </div>
+          <p class="degree">B.S. in Computer Science</p>
+        </article>
+      </div>
+    </section>
 
-  <section class="course">
-    <span class="k">in production now</span>
-    <h2>Ship a SaaS with Rails&nbsp;+ Claude&nbsp;Code</h2>
-    <p>The core skill isn't memorizing Rails. It's having enough Rails judgment to direct an AI agent and own the code it generates. Join the list and get Module 0 free at launch.</p>
-    <a class="cta" href="https://prakashacharya.podia.com/">Join the list →</a>
-  </section>
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <div>
+        <article>
+          <h3>Reel Review</h3>
+          <p class="detail">With Reel Review, a creator can turn a rough idea into a shot list, share a cut with an editor, and pin feedback to a specific moment in the video.</p>
+        </article>
+        <article>
+          <h3>Ship a SaaS with Rails + Claude Code</h3>
+          <p class="detail">I’m writing a course on building and deploying a Rails app with Claude Code. The lessons focus on how to break down a feature, review the generated code, and write tests that catch mistakes.</p>
+        </article>
+      </div>
+    </section>
+  </main>
 
-  <p class="contact">Say hello: <a href="mailto:prakash@prakashacharya.dev">prakash@prakashacharya.dev</a></p>
-
-  <footer>© 2026 Clayton Cloud Solutions LLC</footer>
-</main>
+  <footer>
+    <a class="email" href="mailto:prakash@prakashacharya.dev">prakash@prakashacharya.dev</a>
+    <span>© 2026 Clayton Cloud Solutions LLC</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</div>
 </body>
 </html>
