@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="34 48 272 234" fill="none">
+<defs>
+<pattern id="thin" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+<rect width="4" height="4" fill="#fff6ee"/><path d="M0 0V4" stroke="#da3746" stroke-width="1.2"/>
+</pattern>
+<pattern id="hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+<rect width="3" height="3" fill="#ffc4b9"/><path d="M0 0V3" stroke="#bf1c31" stroke-width="2.8"/>
+</pattern>
+<pattern id="rose" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-55)">
+<rect width="3" height="3" fill="#fff7ed"/><path d="M0 0V3" stroke="#cd2638" stroke-width="2.3"/>
+</pattern>
+</defs>
+<g stroke="#ab172c" stroke-width="1.15" stroke-linejoin="round">
+<polygon fill="#bc1d33" points="279.6,139.5 253.7,159.8 249.3,196.8"/>
+<polygon fill="#ed4b54" points="253.7,159.8 215.3,179.4 212.8,219.4"/>
+<polygon fill="url(#rose)" points="215.3,179.4 170.2,195.4 212.8,219.4"/>
+<polygon fill="url(#hatch)" points="253.7,159.8 212.8,219.4 207.1,265.2 249.3,196.8"/>
+<polygon fill="url(#thin)" points="170.2,195.4 125.4,205.3 161.6,234.2"/>
+<polygon fill="#ffb3a9" points="125.4,205.3 87.5,207.6 161.6,234.2"/>
+<polygon fill="#bc1d33" points="170.2,195.4 161.6,234.2 207.1,265.2 212.8,219.4"/>
+<polygon fill="url(#rose)" points="87.5,207.6 62.4,202 125.8,232.3"/>
+<polygon fill="url(#hatch)" points="87.5,207.6 125.8,232.3 207.1,265.2 161.6,234.2"/>
+<polygon fill="#fffaf4" points="287.5,117.2 278.1,135 279.6,139.5 289,121.7"/>
+<polygon fill="#fffaf4" points="278.1,135 252.2,155.3 253.7,159.8 279.6,139.5"/>
+<polygon fill="#fffaf4" points="252.2,155.3 213.8,174.9 215.3,179.4 253.7,159.8"/>
+<polygon fill="#fffaf4" points="213.8,174.9 168.8,190.9 170.2,195.4 215.3,179.4"/>
+<polygon fill="#fffaf4" points="168.8,190.9 123.9,200.8 125.4,205.3 170.2,195.4"/>
+<polygon fill="#fffaf4" points="123.9,200.8 86,203.1 87.5,207.6 125.4,205.3"/>
+<polygon fill="#fffaf4" points="86,203.1 61,197.5 62.4,202 87.5,207.6"/>
+<polygon fill="#fffaf4" points="61,197.5 52.5,184.8 53.9,189.3 62.4,202"/>
+<polygon fill="#ed4b54" points="246,111.5 278.1,135 287.5,117.2"/>
+<polygon fill="url(#hatch)" points="246,111.5 252.2,155.3 278.1,135"/>
+<polygon fill="#bc1d33" points="225.4,89.8 246,111.5 287.5,117.2 246.8,87.5"/>
+<polygon fill="url(#thin)" points="225.4,89.8 204.8,112.1 246,111.5"/>
+<polygon fill="#ffb3a9" points="195.6,142.8 213.8,174.9 252.2,155.3"/>
+<polygon fill="#bc1d33" points="195.6,142.8 168.8,190.9 213.8,174.9"/>
+<polygon fill="url(#rose)" points="204.8,112.1 195.6,142.8 252.2,155.3 246,111.5"/>
+<polygon fill="#ffe5dd" points="204.8,112.1 155.8,133 195.6,142.8"/>
+<polygon fill="#ffe5dd" points="125.1,163.1 123.9,200.8 168.8,190.9"/>
+<polygon fill="url(#rose)" points="125.1,163.1 86,203.1 123.9,200.8"/>
+<polygon fill="#ed4b54" points="155.8,133 125.1,163.1 168.8,190.9 195.6,142.8"/>
+<polygon fill="url(#thin)" points="155.8,133 107.3,140.2 125.1,163.1"/>
+<polygon fill="url(#thin)" points="75.7,160.5 61,197.5 86,203.1"/>
+<polygon fill="#ed4b54" points="75.7,160.5 52.5,184.8 61,197.5"/>
+<polygon fill="#fffaf4" points="107.3,140.2 75.7,160.5 86,203.1 125.1,163.1"/>
+<polygon fill="#ffb3a9" points="107.3,140.2 87.7,129.5 75.7,160.5"/>
+<polygon fill="url(#rose)" points="87.7,129.5 76.4,136.6 52.5,184.8 75.7,160.5"/>
+<polygon fill="#ed4b54" points="87.7,129.5 108.4,107.1 76.4,136.6"/>
+<polygon fill="url(#thin)" points="246.8,87.5 287.5,117.2 279,104.5"/>
+<polygon fill="url(#rose)" points="205.8,79.1 225.4,89.8 246.8,87.5"/>
+<polygon fill="#fffaf4" points="205.8,79.1 157.3,86.3 108.4,107.1 87.7,129.5 107.3,140.2 155.8,133 204.8,112.1 225.4,89.8"/>
+</g>
+</svg>

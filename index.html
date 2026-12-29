@@ -1,267 +1,210 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Prakash Acharya | Senior Ruby on Rails Engineer</title>
-  <meta name="description" content="Prakash Acharya is a senior Ruby on Rails engineer in Atlanta. Explore his work in healthcare, social media publishing, school ticketing, and video review.">
+  <title>Prakash Acharya | Senior software engineer and product builder</title>
+  <meta name="description" content="Prakash Acharya is a senior software engineer and independent product builder in Atlanta. Explore Reel Review and Foreclosure Finder.">
   <link rel="canonical" href="https://prakashacharya.dev/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23bc1d33' d='M1 12 8 4h16l7 8-15 17z'/%3E%3Cpath fill='none' stroke='white' d='M1 12h30M8 4l8 25 8-25M10 12l6-8 6 8'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Serif:wght@600&amp;display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --paper: #faf9f5;
-      --ink: #201f1d;
-      --body: #454440;
-      --quiet: #64615b;
-      --ruby: #b21930;
-      --line: #dbd9d1;
-      --serif: "IBM Plex Serif", Georgia, "Times New Roman", serif;
-      --sans: "IBM Plex Sans", -apple-system, Arial, sans-serif;
-      --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#faf9f6">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Prakash Acharya">
+  <meta property="og:url" content="https://prakashacharya.dev/">
+  <meta property="og:title" content="Prakash Acharya | Senior software engineer and independent product builder">
+  <meta property="og:description" content="How I built Reel Review for video feedback and Foreclosure Finder for property searches.">
+  <meta property="og:image" content="https://prakashacharya.dev/assets/social.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Prakash Acharya, senior software engineer and independent product builder in Atlanta, Georgia.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Prakash Acharya | Senior software engineer and independent product builder">
+  <meta name="twitter:description" content="How I built Reel Review for video feedback and Foreclosure Finder for property searches.">
+  <meta name="twitter:image" content="https://prakashacharya.dev/assets/social.png">
+  <meta name="twitter:image:alt" content="Prakash Acharya, senior software engineer and independent product builder in Atlanta, Georgia.">
+  <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Prakash Acharya",
+      "url": "https://prakashacharya.dev/",
+      "description": "Senior software engineer and independent product builder",
+      "sameAs": [
+        "https://github.com/pacharya92",
+        "https://www.linkedin.com/in/prakash-a-633589255/"
+      ]
     }
-
-    * { box-sizing: border-box; }
-    body, h1, h2, h3, p { margin: 0; }
-    body { background: var(--paper); color: var(--ink); font: 1.0625rem/1.58 var(--sans); }
-    .wrap { width: min(64rem, 88%); margin: 0 auto; }
-    a { color: inherit; text-decoration: none; }
-    a:hover { color: var(--ruby); text-decoration: underline; text-underline-offset: .24em; }
-    :focus-visible { outline: 2px solid var(--ruby); outline-offset: 5px; }
-    svg { display: block; }
-    .icon { width: 1.12em; height: 1.12em; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-    .inline { display: inline-flex; align-items: center; gap: .45rem; }
-    .accent { color: var(--ruby); }
-
-    header, footer, nav, .links, .line { display: flex; align-items: center; }
-    header, footer, .line { justify-content: space-between; gap: 1rem; }
-    header { padding: 1.6rem 0; border-bottom: 1px solid var(--line); }
-    .brand { font: 500 .9375rem var(--mono); letter-spacing: -.035em; }
-    .brand span { margin-right: .2rem; font-weight: 500; }
-    nav, .links { gap: 1.65rem; font-size: .9375rem; font-weight: 500; }
-
-    .intro { display: grid; grid-template-columns: 1fr 33%; align-items: center; padding: clamp(3rem, 5.4vw, 5rem) 0; }
-    .location, .date, footer { font: .8125rem/1.5 var(--mono); color: var(--quiet); }
-    .location { letter-spacing: .05em; }
-    .location .icon { color: var(--ruby); width: 1.25em; height: 1.25em; }
-    h1 { font: 600 clamp(2.5rem, 5.8vw, 4.375rem)/1.12 var(--serif); letter-spacing: -.055em; margin: .6rem 0 .55rem; }
-    .title { font-size: clamp(1.25rem, 2.3vw, 1.55rem); font-weight: 500; letter-spacing: -.025em; line-height: 1.28; }
-    .bio { font-size: 1.15rem; color: var(--body); margin: 1.25rem 0 1.7rem; max-width: 32em; padding-right: 1.5rem; text-wrap: pretty; }
-    .gem { color: var(--ruby); width: 100%; }
-    .links { flex-wrap: wrap; }
-    .links .icon { width: 1.25em; height: 1.25em; }
-    .email { color: var(--ruby); }
-
-    section { display: grid; grid-template-columns: 25% 1fr; border-top: 1px solid var(--ink); padding: 2.45rem 0 2.75rem; }
-    h2 { font: 600 1.625rem/1.2 var(--serif); letter-spacing: -.035em; }
-    h3 { font-size: 1.3rem; font-weight: 600; letter-spacing: -.025em; line-height: 1.4; }
-    .date { flex-shrink: 0; }
-    .role { margin-top: .16rem; color: var(--ruby); font-size: 1rem; font-weight: 500; }
-    .detail { margin-top: .7rem; color: var(--body); text-wrap: pretty; }
-    .degree { color: var(--body); margin-top: .15rem; }
-    article + article { border-top: 1px solid var(--line); margin-top: 1.7rem; padding-top: 1.7rem; }
-    footer { border-top: 1px solid var(--ink); padding: 1.6rem 0 2.6rem; }
-
-    @media (max-width: 56rem) {
-      .wrap { width: 90%; }
-      section { grid-template-columns: 1fr; padding: 2rem 0; }
-      h2 { margin-bottom: 1.7rem; }
-      .bio { font-size: 1.0625rem; }
-      nav, .links { gap: 1.15rem; }
-    }
-    @media (max-width: 43rem) {
-      .wrap { width: auto; margin: 0 clamp(1rem, 5.5vw, 1.35rem); }
-      header { flex-wrap: wrap; padding: 1.1rem 0; gap: .8rem; }
-      .brand { font-size: .875rem; }
-      nav { font-size: .875rem; gap: 1.2rem; flex-wrap: wrap; }
-      .intro { padding: 2.5rem 0 2.1rem; grid-template-columns: 1fr auto; }
-      .profile { display: contents; }
-      .location { grid-column: 1; grid-row: 1; }
-      .gem { grid-column: 2; grid-row: 1; width: 5.75rem; margin: -1.3rem -.5rem -.7rem 0; }
-      .profile > :not(.location) { grid-column: 1 / -1; }
-      h1 { font-size: clamp(1.875rem, 9.75vw, 3.4rem); margin: .6rem 0; }
-      .title { font-size: clamp(1rem, 4.95vw, 1.25rem); }
-      .bio { padding: 0; margin: 1rem 0 1.3rem; }
-      .links { gap: clamp(.75rem, 4.5vw, 1.25rem); font-size: .9rem; }
-      .line, footer { flex-direction: column; align-items: flex-start; gap: .4rem; }
-      .date { order: -1; font-size: .78rem; }
-      h2 { font-size: 1.55rem; margin-bottom: 1.5rem; }
-      h3 { font-size: 1.23rem; }
-      .detail, .degree { font-size: 1rem; }
-      footer { font-size: .75rem; gap: .85rem; }
-    }
-  </style>
+  </script>
+  <script src="site.js" defer></script>
 </head>
 <body id="top">
-<div class="wrap">
-  <header>
-    <a class="brand" href="#top"><span class="accent" aria-hidden="true">~/</span>prakashacharya.dev</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="out" viewBox="0 0 16 16">
+      <path d="M3 13 13 3M3.5 3H13v9.5"/>
+    </symbol>
+    <symbol id="up" viewBox="0 0 16 16">
+      <path d="M8 14V2M2.5 7.5 8 2l5.5 5.5"/>
+    </symbol>
+  </svg>
+  <header class="masthead wrap">
+    <a class="brand" href="#top" aria-label="Prakash Acharya, back to top">
+      <img src="assets/ruby.svg" width="54" height="46" alt="">
+    </a>
     <nav aria-label="Main">
+      <a href="#projects">Work</a>
       <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
-      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a class="mail" href="mailto:prakash@prakashacharya.dev">Email</a>
     </nav>
   </header>
 
-  <main>
+  <main id="main" class="wrap" tabindex="-1">
     <div class="intro">
-      <div class="profile">
-        <p class="location inline">
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>
-          Atlanta, Georgia
-        </p>
-        <h1>Prakash Acharya<span class="accent" aria-hidden="true">.</span></h1>
-        <p class="title">Senior Ruby on Rails Engineer</p>
-        <p class="bio">I’ve been building web apps since 2017. Today I work on healthcare software at Patient Discovery Solutions. In my spare time, I’m usually playing bass, practicing guitar, or working on <a href="#projects" class="accent">Reel Review</a>.</p>
-        <div class="links">
-          <a class="inline email" href="mailto:prakash@prakashacharya.dev">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
-            Email
-          </a>
-          <a class="inline" href="https://github.com/pacharya92">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21.5v-3.7c0-.9.3-1.5.8-2-3.7-.4-6.3-2-6.3-6 0-1.5.5-2.7 1.4-3.7-.3-1.2-.3-2.5.1-3.6 1.2-.1 2.8.6 4.2 1.5a13 13 0 0 1 5.6 0c1.4-.9 3-1.6 4.2-1.5.4 1.1.4 2.4.1 3.6.9 1 1.4 2.2 1.4 3.7 0 4-2.6 5.6-6.3 6 .5.5.8 1.1.8 2v3.7M9 19c-5 1.5-4.1-2.5-6.8-3"/></svg>
-            GitHub
-          </a>
-          <a class="inline" href="https://www.linkedin.com/in/prakash-a-633589255/">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="3"/><path d="M7.3 10.8v6.5M7.3 7.1v.2M11.5 10.8v6.5m0-3.9a2.7 2.7 0 0 1 5.4 0v3.9" stroke-width="2.2"/></svg>
-            LinkedIn
-          </a>
+      <div>
+        <h1>Prakash Acharya<span aria-hidden="true">.</span></h1>
+        <p class="role">Senior software engineer and independent product builder</p>
+      </div>
+      <div class="bio">
+        <p>I work remotely from Atlanta on healthcare software. I built <a href="https://reel-review.app/">Reel Review</a>, a Rails app for video feedback, and <a href="https://foreclosureapi.com/">Foreclosure Finder</a>, a property search API.</p>
+        <div class="profiles">
+          <a href="https://github.com/pacharya92">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+          <a href="https://www.linkedin.com/in/prakash-a-633589255/">LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
         </div>
       </div>
-      <!-- A faceted ruby in orthographic projection. -->
-      <svg class="gem" viewBox="0 0 340 314" fill="none" aria-hidden="true">
-        <defs>
-          <pattern id="thin" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
-            <rect width="4" height="4" fill="#fff6ee"/><path d="M0 0V4" stroke="#da3746" stroke-width="1.2"/>
-          </pattern>
-          <pattern id="hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
-            <rect width="3" height="3" fill="#ffc4b9"/><path d="M0 0V3" stroke="#bf1c31" stroke-width="2.8"/>
-          </pattern>
-          <pattern id="rose" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-55)">
-            <rect width="3" height="3" fill="#fff7ed"/><path d="M0 0V3" stroke="#cd2638" stroke-width="2.3"/>
-          </pattern>
-        </defs>
-        <g stroke="currentColor" stroke-width=".75" opacity=".44">
-          <circle cx="170" cy="151" r="129" stroke-dasharray="2 4"/>
-          <path d="M19 151H321 M170 6V296 M21 199L319 103 M124 9L216 293" stroke-dasharray="4 4"/>
-          <path d="M36 22h10m-5 -5v10 M294 22h10m-5 -5v10 M36 280h10m-5 -5v10 M294 280h10m-5 -5v10"/>
-          <ellipse cx="170" cy="151" rx="151" ry="40" transform="rotate(-18 170 151)"/>
-        </g>
-        <g stroke="#ab172c" stroke-width="1.15" stroke-linejoin="round">
-          <polygon fill="#bc1d33" points="279.6,139.5 253.7,159.8 249.3,196.8"/>
-          <polygon fill="#ed4b54" points="253.7,159.8 215.3,179.4 212.8,219.4"/>
-          <polygon fill="url(#rose)" points="215.3,179.4 170.2,195.4 212.8,219.4"/>
-          <polygon fill="url(#hatch)" points="253.7,159.8 212.8,219.4 207.1,265.2 249.3,196.8"/>
-          <polygon fill="url(#thin)" points="170.2,195.4 125.4,205.3 161.6,234.2"/>
-          <polygon fill="#ffb3a9" points="125.4,205.3 87.5,207.6 161.6,234.2"/>
-          <polygon fill="#bc1d33" points="170.2,195.4 161.6,234.2 207.1,265.2 212.8,219.4"/>
-          <polygon fill="url(#rose)" points="87.5,207.6 62.4,202 125.8,232.3"/>
-          <polygon fill="url(#hatch)" points="87.5,207.6 125.8,232.3 207.1,265.2 161.6,234.2"/>
-          <polygon fill="#fffaf4" points="287.5,117.2 278.1,135 279.6,139.5 289,121.7"/>
-          <polygon fill="#fffaf4" points="278.1,135 252.2,155.3 253.7,159.8 279.6,139.5"/>
-          <polygon fill="#fffaf4" points="252.2,155.3 213.8,174.9 215.3,179.4 253.7,159.8"/>
-          <polygon fill="#fffaf4" points="213.8,174.9 168.8,190.9 170.2,195.4 215.3,179.4"/>
-          <polygon fill="#fffaf4" points="168.8,190.9 123.9,200.8 125.4,205.3 170.2,195.4"/>
-          <polygon fill="#fffaf4" points="123.9,200.8 86,203.1 87.5,207.6 125.4,205.3"/>
-          <polygon fill="#fffaf4" points="86,203.1 61,197.5 62.4,202 87.5,207.6"/>
-          <polygon fill="#fffaf4" points="61,197.5 52.5,184.8 53.9,189.3 62.4,202"/>
-          <polygon fill="#ed4b54" points="246,111.5 278.1,135 287.5,117.2"/>
-          <polygon fill="url(#hatch)" points="246,111.5 252.2,155.3 278.1,135"/>
-          <polygon fill="#bc1d33" points="225.4,89.8 246,111.5 287.5,117.2 246.8,87.5"/>
-          <polygon fill="url(#thin)" points="225.4,89.8 204.8,112.1 246,111.5"/>
-          <polygon fill="#ffb3a9" points="195.6,142.8 213.8,174.9 252.2,155.3"/>
-          <polygon fill="#bc1d33" points="195.6,142.8 168.8,190.9 213.8,174.9"/>
-          <polygon fill="url(#rose)" points="204.8,112.1 195.6,142.8 252.2,155.3 246,111.5"/>
-          <polygon fill="#ffe5dd" points="204.8,112.1 155.8,133 195.6,142.8"/>
-          <polygon fill="#ffe5dd" points="125.1,163.1 123.9,200.8 168.8,190.9"/>
-          <polygon fill="url(#rose)" points="125.1,163.1 86,203.1 123.9,200.8"/>
-          <polygon fill="#ed4b54" points="155.8,133 125.1,163.1 168.8,190.9 195.6,142.8"/>
-          <polygon fill="url(#thin)" points="155.8,133 107.3,140.2 125.1,163.1"/>
-          <polygon fill="url(#thin)" points="75.7,160.5 61,197.5 86,203.1"/>
-          <polygon fill="#ed4b54" points="75.7,160.5 52.5,184.8 61,197.5"/>
-          <polygon fill="#fffaf4" points="107.3,140.2 75.7,160.5 86,203.1 125.1,163.1"/>
-          <polygon fill="#ffb3a9" points="107.3,140.2 87.7,129.5 75.7,160.5"/>
-          <polygon fill="url(#rose)" points="87.7,129.5 76.4,136.6 52.5,184.8 75.7,160.5"/>
-          <polygon fill="#ed4b54" points="87.7,129.5 108.4,107.1 76.4,136.6"/>
-          <polygon fill="url(#thin)" points="246.8,87.5 287.5,117.2 279,104.5"/>
-          <polygon fill="url(#rose)" points="205.8,79.1 225.4,89.8 246.8,87.5"/>
-          <polygon fill="#fffaf4" points="205.8,79.1 157.3,86.3 108.4,107.1 87.7,129.5 107.3,140.2 155.8,133 204.8,112.1 225.4,89.8"/>
-        </g>
-      </svg>
     </div>
 
-    <section id="experience" aria-labelledby="work-heading">
-      <h2 id="work-heading">Experience</h2>
-      <div>
-        <article>
-          <div class="line">
-            <h3>Patient Discovery Solutions</h3>
-            <p class="date"><time datetime="2022-10">Oct 2022</time> – Present</p>
+    <section id="projects" aria-label="Independent projects">
+      <article class="feature" aria-labelledby="reel-review">
+        <div class="product">
+          <div class="product-title">
+            <h2 id="reel-review">Reel Review</h2>
+            <span class="status">Open beta</span>
           </div>
-          <p class="role">Full Stack Software and Infrastructure Developer</p>
-          <p class="detail">I build tools that help care teams review patient assessments and track follow-up care. I work across Rails and Vue.js, integrate healthcare APIs, tune PostgreSQL queries, and manage AWS infrastructure with Terraform.</p>
+          <p>An editor shares a cut. The client pins a note to a moment in the video, compares revisions side by side and signs off.</p>
+          <a class="sample" href="https://reel-review.app/#share">Try the live sample <svg aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+
+        <figure>
+          <picture>
+            <source media="(max-width: 35rem)" srcset="assets/note-mobile.webp" width="672" height="312">
+            <img src="assets/note-desktop.webp" srcset="assets/note-840.webp 840w, assets/note-desktop.webp 1350w"
+                 sizes="(max-width: 57rem) 90vw, (max-width: 82rem) 51vw, 660px"
+                 width="1350" height="658" fetchpriority="high"
+                 alt="In the demo, a note pinned to a hiker at 0:03 asks for a closer shot.">
+          </picture>
+          <figcaption>
+            <div class="media-links">
+              <a class="film" href="assets/review.mp4" id="watch" aria-describedby="sample-caption">
+                <svg class="play" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3v14l12-7z"/></svg>
+                Play 13s demo
+              </a>
+              <span id="sample-caption">Public sample · Demo data</span>
+            </div>
+            <p class="pin">I store each pin’s position relative to the picture. That keeps it on the same spot when the client player adds black bars.</p>
+            <details class="transcript">
+              <summary>Read the demo transcript</summary>
+              <p>At 0:03 in the sample video, Maya pins a note to the hiker. “Can we get closer to the hiker?” Two cuts play side by side. The second is a closer shot. The reviewer selects it and signs off on V2. The sample saves that choice only in the current tab.</p>
+            </details>
+          </figcaption>
+        </figure>
+
+        <div class="decision">
+          <h3>What if the cut changes mid-review?</h3>
+          <p>I tied sign-off to the cut a client opened. If the editor uploads V2 while the client is watching V1, the server won’t accept a sign-off on V1. V2 needs its own approval.</p>
+          <a class="still" href="assets/review-portal.webp" aria-describedby="portal-description">Client portal screenshot <span>(demo data)</span></a>
+          <span id="portal-description" hidden>The client portal shows a note at 0:03 and controls to approve V2 or send it back with notes.</span>
+        </div>
+      </article>
+
+      <article id="foreclosure-finder" class="feature api" aria-labelledby="finder-title">
+        <div class="product">
+          <div class="product-title">
+            <h2 id="finder-title">Foreclosure Finder</h2>
+            <span class="status">Published on RapidAPI</span>
+          </div>
+          <p>I built an API for foreclosure auctions and bank-owned homes. One ZIP code search checks five U.S. sources and returns listings in a common format.</p>
+          <a class="sample" href="https://foreclosureapi.com/guides/foreclosure-api-quickstart">Read the API quickstart <svg aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+
+        <div class="decision">
+          <h3>When a source times out</h3>
+          <p>In this test, HUD returned one listing and Auction.com timed out. The API kept the listing and flagged the missing source so the caller could retry it.</p>
+          <figure class="response">
+            <pre><code>{
+  "returned": 1,
+  "partial": true,
+  "failedSources": ["auction"]
+}</code></pre>
+            <figcaption>Excerpt from <code>meta</code> · Synthetic test data</figcaption>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <section id="experience" class="split" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <div class="history">
+        <article>
+          <div class="job">
+            <h3>Patient Discovery Solutions <span>Boston, MA</span></h3>
+            <p><time datetime="2022-10">Oct 2022</time> to present</p>
+          </div>
+          <p class="title">Full Stack Software and Infrastructure Developer</p>
+          <p>I build tools in Rails and Vue.js that help care teams review assessments and track follow-up care. I also tune PostgreSQL queries and manage AWS infrastructure with Terraform.</p>
         </article>
         <article>
-          <div class="line">
+          <div class="job">
             <h3>HeyOrca</h3>
-            <p class="date"><time datetime="2019-02">Feb 2019</time> – <time datetime="2020-03">Mar 2020</time></p>
+            <p><time datetime="2019-02">Feb 2019</time> to <time datetime="2020-03">Mar 2020</time></p>
           </div>
-          <p class="role">Full Stack Software Developer</p>
-          <p class="detail">I worked on a shared calendar that let marketing teams schedule posts across social networks. I built features in React and Laravel and connected the app to publishing APIs and AWS Lambda.</p>
+          <p class="title">Full Stack Software Developer</p>
+          <p>I built features in React and Laravel for a shared calendar that let marketing teams schedule posts across social networks.</p>
         </article>
         <article>
-          <div class="line">
-            <h3>GoFan</h3>
-            <p class="date"><time datetime="2017-03">Mar 2017</time> – <time datetime="2018-12">Dec 2018</time></p>
+          <div class="job">
+            <h3>GoFan <span>Now part of PlayOn Sports</span></h3>
+            <p><time datetime="2017-03">Mar 2017</time> to <time datetime="2018-12">Dec 2018</time></p>
           </div>
-          <p class="role">Ruby on Rails Developer</p>
-          <p class="detail">I built interactive seating maps so families could pick their seats for school games and performances. I used Active Record to model the rows and sections in each stadium or theater.</p>
+          <p class="title">Ruby on Rails Developer</p>
+          <p>I modeled venues in Active Record and built seating maps for GoFan’s ticketing platform so families could choose seats for school games and performances.</p>
         </article>
       </div>
     </section>
 
-    <section id="education" aria-labelledby="school-heading">
-      <h2 id="school-heading">Education</h2>
+    <section id="about" class="split" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
       <div>
-        <article>
-          <div class="line">
-            <h3>Georgia Tech</h3>
-            <p class="date">Starting Spring 2027</p>
-          </div>
-          <p class="degree">Incoming M.S. student in Computer Science (OMSCS)</p>
-        </article>
-        <article>
-          <div class="line">
-            <h3>Clayton State University</h3>
-            <p class="date"><time datetime="2016">2016</time></p>
-          </div>
-          <p class="degree">B.S. in Computer Science</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="projects" aria-labelledby="projects-heading">
-      <h2 id="projects-heading">Projects</h2>
-      <div>
-        <article>
-          <h3>Reel Review</h3>
-          <p class="detail">With Reel Review, a creator can turn a rough idea into a shot list, share a cut with an editor, and pin feedback to a specific moment in the video.</p>
-        </article>
-        <article>
-          <h3>Ship a SaaS with Rails + Claude Code</h3>
-          <p class="detail">I’m writing a course on building and deploying a Rails app with Claude Code. The lessons focus on how to break down a feature, review the generated code, and write tests that catch mistakes.</p>
-        </article>
+        <p id="education">I earned my B.S. in Computer Science at Clayton State University in 2016. I’ve been admitted to Georgia Tech’s online master’s program in computer science (OMSCS) for spring 2027.</p>
+        <p>I also love to play music in my free time. I play bass, guitar and viola.</p>
+        <a class="contact" href="mailto:prakash@prakashacharya.dev">prakash@prakashacharya.dev</a>
       </div>
     </section>
   </main>
 
-  <footer>
-    <a class="email" href="mailto:prakash@prakashacharya.dev">prakash@prakashacharya.dev</a>
-    <span>© 2026 Clayton Cloud Solutions LLC</span>
-    <a href="#top">Back to top ↑</a>
+  <footer class="wrap">
+    <span>© Prakash Acharya</span>
+    <a href="#top">Back to top <svg aria-hidden="true"><use href="#up"/></svg></a>
   </footer>
-</div>
+
+  <dialog id="recording" aria-labelledby="film-title" aria-describedby="film-description">
+    <div class="dialog-bar">
+      <h2 id="film-title">Reel Review demo</h2>
+      <form method="dialog">
+        <button type="submit">Close <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 3 10 10M13 3 3 13"/></svg></button>
+      </form>
+    </div>
+    <video width="1152" height="998" controls playsinline preload="none" aria-label="Ridge walk sample review" aria-describedby="film-description">
+      <source src="assets/review.mp4" type="video/mp4">
+      <track src="assets/review.vtt" label="English" kind="captions" srclang="en" default>
+      <a href="assets/review.mp4">Open the recording</a>
+    </video>
+    <p id="film-error" role="alert" hidden>The recording couldn’t load. <a href="https://reel-review.app/#share">Open the live sample</a></p>
+    <p id="film-description">Silent demo with sample data. Maya asks for a closer shot of the hiker. The reviewer compares both cuts and approves V2. The choice stays in the sample tab.</p>
+  </dialog>
 </body>
 </html>
